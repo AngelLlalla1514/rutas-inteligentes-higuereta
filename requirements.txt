@@ -1,0 +1,7 @@
+matplotlib>=3.7
+streamlit>=1.50
+pandas>=2.0
+folium>=0.15
+streamlit-folium>=0.20
+networkx>=3.0      # opcional: solo para verificar Dijkstra en las pruebas
+pytest>=7.0

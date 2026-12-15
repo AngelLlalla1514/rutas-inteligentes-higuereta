@@ -2,10 +2,10 @@
 
 🇪🇸 [Leer en español](README.es.md) · 🇷🇺 [Краткое описание на русском](#краткое-описание-на-русском) 🔗 **Live demo:** https://rutas-inteligentes-higuereta.streamlit.app/
 
-**Every morning, thousands of drivers lose time at the Óvalo Higuereta (Santiago de Surco, Lima),
-one of the city's busiest intersections.** This project builds a mathematical and computational
-model that finds a faster route, and shows it with real field data: a recommended alternative
-route that saves **20.99 %** of the travel time once traffic-light waiting is included.
+**The Óvalo Higuereta (Santiago de Surco, Lima) is a high-traffic intersection; this project
+measures and models how to reduce travel time there.** Using field data, it builds a
+mathematical and computational model that identifies a faster alternative route, which saves
+**20.99 %** of travel time once traffic-light waiting is included.
 
 Course project for *Discrete Mathematics and Analytic Geometry* (CIIN1300P),
 Universidad Privada del Norte (UPN), 2026-I. The code reproduces, step by step, the

@@ -2,11 +2,10 @@
 
 🇬🇧 [Read in English](README.md) 🔗 **Demo en vivo:** https://rutas-inteligentes-higuereta.streamlit.app/
 
-**Cada mañana, miles de conductores pierden tiempo en el Óvalo Higuereta (Santiago de Surco, Lima),
-una de las intersecciones más congestionadas de la ciudad.** Este proyecto construye un modelo
-matemático y computacional que encuentra una ruta más rápida y lo demuestra con datos reales de
-campo: una ruta alternativa recomendada que ahorra un **20.99 %** del tiempo de viaje al incluir la
-espera en los semáforos.
+**El Óvalo Higuereta (Santiago de Surco, Lima) es una intersección de alto tráfico; este
+proyecto mide y modela cómo reducir el tiempo de viaje.** Con datos de campo, construye un
+modelo matemático y computacional que identifica una ruta alternativa más rápida, la cual
+ahorra un **20.99 %** del tiempo de viaje al incluir la espera en los semáforos.
 
 Proyecto del curso *Matemática Discreta y Geometría Analítica* (CIIN1300P),
 Universidad Privada del Norte (UPN), 2026-I. El código reproduce, paso a paso, los cálculos del

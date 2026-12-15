@@ -18,9 +18,7 @@ proyecto mide y modela cómo reducir el tiempo de viaje.** Con datos de campo, c
 modelo matemático y computacional que identifica una ruta alternativa más rápida, la cual
 ahorra un **20.99 %** del tiempo de viaje al incluir la espera en los semáforos.
 
-Proyecto del curso *Matemática Discreta y Geometría Analítica* (CIIN1300P),
-Universidad Privada del Norte (UPN), 2026-I. El código reproduce, paso a paso, los cálculos del
-informe técnico.
+**Aplicación de métodos de optimización y modelado matemático a un problema real de movilidad urbana en Lima, con validación de campo y prototipo interactivo.**
 
 ![Grafo ponderado de las intersecciones](figuras/fig2_grafo_ponderado.png)
 

@@ -39,6 +39,21 @@ informe técnico.
 | `app.py` | **App web interactiva** con Streamlit |
 | `src/datos.py` | Datos de campo: nodos GPS, tiempos, conteo vehicular y encuesta |
 
+##  Descripción de la arquitectura
+
+```mermaid
+graph TD
+    A["Datos de campo<br/>src/datos.py"] --> B["Dijkstra y Grafo<br/>src/dijkstra.py"]
+    A --> C["Álgebra Booleana<br/>src/boole.py"]
+    A --> D["Geometría Analítica<br/>src/vectores.py"]
+    A --> E["Regresión ML<br/>src/prediccion.py"]
+    B --> F["Análisis de Rutas<br/>src/analisis.py"]
+    C --> F
+    D --> F
+    E --> F
+    F --> G["Visualización<br/>src/figuras.py, src/mapa.py"]
+    G --> H["App Web<br/>app.py + Streamlit"]
+```
 ## Resultados principales
 
 - **Ruta óptima (Dijkstra):** N1 → N3 → N4 tarda **5.0 min** de recorrido, frente a 6.0 min de la ruta actual (N1 → N2 → N4).

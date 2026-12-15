@@ -40,7 +40,7 @@ calculations of the technical report.
 ## Interactive web app
 
 ```bash
-streamlit run app.py
+streamlit run app.py             # or: python -m streamlit run app.py
 ```
 
 You can choose the origin and destination, change the travel time of each segment with sliders
@@ -89,7 +89,11 @@ pip install -r requirements.txt
 python main.py                   # prints results and generates the figures in figuras/
 python main.py --sin-figuras     # prints results only
 python -m pytest -q              # runs the 13 automated tests
+streamlit run app.py             # opens the interactive web app in your browser
 ```
+
+If your system says `streamlit` is not recognized (common on Windows), use
+`python -m streamlit run app.py` instead.
 
 ## Limitations and future work
 

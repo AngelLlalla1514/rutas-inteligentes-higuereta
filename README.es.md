@@ -41,7 +41,7 @@ informe técnico.
 ## App web interactiva
 
 ```bash
-streamlit run app.py
+streamlit run app.py             # o: python -m streamlit run app.py
 ```
 
 Permite elegir origen y destino, cambiar el tiempo de cada tramo con sliders (para simular
@@ -89,7 +89,11 @@ pip install -r requirements.txt
 python main.py                   # imprime resultados y genera las figuras en figuras/
 python main.py --sin-figuras     # solo imprime resultados
 python -m pytest -q              # ejecuta las 13 pruebas automáticas
+streamlit run app.py             # abre la app web interactiva en el navegador
 ```
+
+Si tu sistema dice que `streamlit` no se reconoce (frecuente en Windows), usa
+`python -m streamlit run app.py`.
 
 ## Limitaciones y trabajo futuro
 

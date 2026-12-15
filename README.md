@@ -18,9 +18,7 @@ measures and models how to reduce travel time there.** Using field data, it buil
 mathematical and computational model that identifies a faster alternative route, which saves
 **20.99 %** of travel time once traffic-light waiting is included.
 
-Course project for *Discrete Mathematics and Analytic Geometry* (CIIN1300P),
-Universidad Privada del Norte (UPN), 2026-I. The code reproduces, step by step, the
-calculations of the technical report.
+**Application of optimization methods and mathematical modeling to a real urban mobility problem in Lima, with field validation and an interactive prototype.**
 
 ![Weighted graph of the intersections](figuras/fig2_grafo_ponderado.png)
 

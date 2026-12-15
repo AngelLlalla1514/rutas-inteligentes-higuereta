@@ -1,0 +1,13 @@
+# El usuario puede elegir tema claro u oscuro desde el menú ⋮ → Settings → Theme
+# (por defecto sigue la preferencia de su sistema operativo).
+[theme.light]
+primaryColor = "#4472C4"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F2F7FD"
+textColor = "#1F2937"
+
+[theme.dark]
+primaryColor = "#6C9BF2"
+backgroundColor = "#0E1117"
+secondaryBackgroundColor = "#1A1F2B"
+textColor = "#E5E7EB"

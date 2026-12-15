@@ -39,6 +39,21 @@ calculations of the technical report.
 | `app.py` | **Interactive web app** built with Streamlit |
 | `src/datos.py` | Field data: GPS nodes, travel times, vehicle counts and survey |
 
+## Architecture Overview
+
+```mermaid
+graph TD
+    A["Field Data<br/>src/datos.py"] --> B["Dijkstra & Graph<br/>src/dijkstra.py"]
+    A --> C["Boolean Algebra<br/>src/boole.py"]
+    A --> D["Analytic Geometry<br/>src/vectores.py"]
+    A --> E["ML Regression<br/>src/prediccion.py"]
+    B --> F["Route Analysis<br/>src/analisis.py"]
+    C --> F
+    D --> F
+    E --> F
+    F --> G["Visualization<br/>src/figuras.py, src/mapa.py"]
+    G --> H["Web App<br/>app.py + Streamlit"]
+```
 ## Main results
 
 - **Optimal route (Dijkstra):** N1 → N3 → N4 takes **5.0 min** of driving, versus 6.0 min for the current route (N1 → N2 → N4).

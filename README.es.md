@@ -2,6 +2,17 @@
 
 🇬🇧 [Read in English](README.md) 🔗 **Demo en vivo:** https://rutas-inteligentes-higuereta.streamlit.app/
 
+## 📸 Vista previa de la aplicación
+
+| | |
+|:---:|:---:|
+| ![Mapa interactivo](docs/1_mapa_interactivo.png) | ![Grafo](docs/2_grafo_ruta_optima.png) |
+| *Mapa interactivo: ruta óptima N1 → N3 → N4 en verde* | *Grafo: Dijkstra minimiza tiempo, no distancia* |
+| ![Iteraciones de Dijkstra](docs/4_iteraciones_dijkstra.png) | ![Tabla de resultados](docs/3_tabla_dijkstra_resultados.png) |
+| *Iteraciones de Dijkstra y cola de prioridad (`heapq`)* | *Tiempos mínimos desde el origen a todos los nodos* |
+| ![Sin conflicto](docs/5_semaforos_sin_conflicto.png) | ![Con conflicto](docs/6_semaforos_con_conflicto.png) |
+| *Simulador booleano: sin conflicto (Cnf = 0)* | *Simulador booleano: conflicto (Cnf = 1)* |
+
 **El Óvalo Higuereta (Santiago de Surco, Lima) es una intersección de alto tráfico; este
 proyecto mide y modela cómo reducir el tiempo de viaje.** Con datos de campo, construye un
 modelo matemático y computacional que identifica una ruta alternativa más rápida, la cual
@@ -93,6 +104,16 @@ streamlit run app.py             # abre la app web interactiva en el navegador
 
 Si tu sistema dice que `streamlit` no se reconoce (frecuente en Windows), usa
 `python -m streamlit run app.py`.
+
+## ✅ Evidencia de tests y calidad
+
+- **13 pruebas automatizadas** (`pytest`) que validan:
+  - El algoritmo de Dijkstra y las distancias mínimas
+  - El álgebra booleana de los semáforos (8 filas de la tabla de verdad)
+  - La regresión lineal de tiempos de espera (R² = 0.93)
+  - La comparación de rutas y el cálculo de mejora porcentual
+- **Código modular**: separación clara en `src/`, `tests/`, `app.py` y `main.py`
+- **Licencia MIT** y entorno reproducible (`requirements.txt`)
 
 ## Limitaciones y trabajo futuro
 

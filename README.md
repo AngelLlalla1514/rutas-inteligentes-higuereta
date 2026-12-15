@@ -2,6 +2,17 @@
 
 🇪🇸 [Leer en español](README.es.md) · 🇷🇺 [Краткое описание на русском](#краткое-описание-на-русском) 🔗 **Live demo:** https://rutas-inteligentes-higuereta.streamlit.app/
 
+## 📸 Application Preview
+
+| | |
+|:---:|:---:|
+| ![Interactive map](docs/1_mapa_interactivo.png) | ![Graph](docs/2_grafo_ruta_optima.png) |
+| *Interactive map: optimal route N1 → N3 → N4 in green* | *Graph: Dijkstra minimizes time, not distance* |
+| ![Dijkstra iterations](docs/4_iteraciones_dijkstra.png) | ![Results table](docs/3_tabla_dijkstra_resultados.png) |
+| *Dijkstra iterations and priority queue (`heapq`)* | *Minimum times from origin to all nodes* |
+| ![No conflict](docs/5_semaforos_sin_conflicto.png) | ![Conflict](docs/6_semaforos_con_conflicto.png) |
+| *Boolean traffic light simulator: no conflict (Cnf = 0)* | *Boolean traffic light simulator: conflict (Cnf = 1)* |
+
 **The Óvalo Higuereta (Santiago de Surco, Lima) is a high-traffic intersection; this project
 measures and models how to reduce travel time there.** Using field data, it builds a
 mathematical and computational model that identifies a faster alternative route, which saves
@@ -94,6 +105,16 @@ streamlit run app.py             # opens the interactive web app in your browser
 
 If your system says `streamlit` is not recognized (common on Windows), use
 `python -m streamlit run app.py` instead.
+
+## ✅ Tests and Quality Assurance
+
+- **13 automated tests** (`pytest`) covering:
+  - Dijkstra's algorithm and shortest path distances
+  - Traffic light boolean algebra (8-row truth table)
+  - Linear regression for waiting times (R² = 0.93)
+  - Route comparison and percentage improvement
+- **Modular code**: clean separation in `src/`, `tests/`, `app.py`, `main.py`
+- **MIT License** and reproducible environment (`requirements.txt`)
 
 ## Limitations and future work
 

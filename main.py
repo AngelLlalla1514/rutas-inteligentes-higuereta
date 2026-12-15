@@ -6,7 +6,8 @@ Reproduce en código todo el modelo del informe técnico:
   3. Álgebra de Boole del sistema semafórico (tabla de verdad y simplificación).
   4. Modelo vectorial de las rutas (magnitudes, ángulos, proyección, intersección).
   5. Comparación de rutas y mejora porcentual.
-  6. Figuras del informe (carpeta `figuras/`).
+  6. Machine learning: regresión espera semafórica vs. flujo y sensibilidad de la ruta.
+  7. Figuras del informe (carpeta `figuras/`).
 
 Uso:
     python main.py                 # imprime resultados y genera las figuras
@@ -15,7 +16,7 @@ Uso:
 import argparse
 import math
 
-from src import analisis, boole, vectores
+from src import analisis, boole, prediccion, vectores
 from src.datos import ARISTAS, CONTEO, EXPERIMENTO, NODOS, VECTORES
 from src.dijkstra import (construir_grafo, dijkstra, grados, matriz_adyacencia,
                           reconstruir_camino)
@@ -85,11 +86,22 @@ def main(generar_figuras=True):
     print("Total por nodo (30 min):", total)
     print(f"Motos lineales: {motos / sum(total.values()) * 100:.1f} % del flujo total")
 
+    seccion("7. MACHINE LEARNING: ESPERA SEMAFÓRICA vs. FLUJO")
+    modelo, m = prediccion.ajustar_modelo()
+    print(f"espera(s) = {m['pendiente_s_por_veh']:.3f} · flujo + {m['intercepto_s']:.1f}   "
+          f"(n = {m['n']})")
+    print(f"R² = {m['r2']:.3f}  |  error medio Leave-One-Out = {m['mae_loo_s']:.1f} s")
+    print("\nSensibilidad de la ruta N1 → N4 a la demanda (incluye esperas predichas):")
+    for fila in prediccion.sensibilidad_demanda("N1", "N4"):
+        print(f"  demanda ×{fila['factor']:<4} → {' → '.join(fila['camino'])}  "
+              f"{fila['tiempo_min']:.2f} min")
+
     if generar_figuras:
         from src.figuras import generar_todas
-        seccion("7. FIGURAS")
+        seccion("8. FIGURAS")
         for ruta in generar_todas("figuras"):
             print("Generada:", ruta)
+        print("Generada:", prediccion.figura_regresion())
 
 
 if __name__ == "__main__":

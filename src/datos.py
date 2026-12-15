@@ -24,7 +24,7 @@ ARISTAS = [
     ("N4", "N5", 2.5),
 ]
 
-# Posiciones esquemáticas para dibujar el grafo.
+# Posiciones esquemáticas para dibujar el grafo (mismas coordenadas del informe).
 POS_GRAFO = {"N1": (0, 0), "N2": (3, 1), "N3": (-1, -2), "N4": (6, -1), "N5": (5, 2)}
 
 # --- Vectores de los tramos (metros, N1 = origen) ---------------------------
@@ -36,7 +36,7 @@ VECTORES = {
     "v5": ("N2", "N5", (200, 160)),
 }
 
-# --- Conteo vehicular ----
+# --- Conteo vehicular (30 min en hora punta): autos, buses/micros, motos ----
 CONTEO = {
     "N1": {"autos": 320, "buses": 45, "motos": 80, "espera_seg": 45},
     "N2": {"autos": 180, "buses": 30, "motos": 40, "espera_seg": 30},

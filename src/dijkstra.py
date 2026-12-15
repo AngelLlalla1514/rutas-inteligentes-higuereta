@@ -1,4 +1,4 @@
-"""Algoritmo de Dijkstra con cola de prioridad y registro de iteraciones."""
+"""Algoritmo de Dijkstra con cola de prioridad (heap) y registro de iteraciones."""
 import heapq
 import math
 
@@ -33,7 +33,7 @@ def dijkstra(grafo, origen):
     while cola:
         d_u, u = heapq.heappop(cola)
         if u in visitados:
-            continue  
+            continue  # entrada obsoleta de la cola
         visitados.add(u)
         for v, peso in grafo[u].items():
             if d_u + peso < dist[v]:

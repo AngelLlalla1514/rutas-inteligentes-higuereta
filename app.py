@@ -67,8 +67,8 @@ if estilo_mapa.startswith("Automático"):
     estilo_mapa = "Oscuro" if tema == "oscuro" else "Claro"
 
 tab_ruta, tab_mapa, tab_it, tab_sem, tab_datos = st.tabs(
-    [" Ruta óptima", " Mapa interactivo", " Iteraciones de Dijkstra",
-     " Semáforos (Boole)", " Datos de campo"])
+    ["🗺️ Ruta óptima", "🌍 Mapa interactivo", "🔢 Iteraciones de Dijkstra",
+     "🚥 Semáforos (Boole)", "📊 Datos de campo"])
 
 with tab_ruta:
     if origen == destino:
@@ -135,9 +135,9 @@ with tab_sem:
     c = c3.toggle("C · Giro a la izquierda en verde", value=False)
     causa = boole.CAUSAS[(int(a), int(b), int(c))]
     if boole.conflicto_simplificado(a, b, c):
-        st.error(f" CONFLICTO — {causa}")
+        st.error(f"⚠️ CONFLICTO — {causa}")
     else:
-        st.success(f" Sin conflicto — {causa}")
+        st.success(f"✅ Sin conflicto — {causa}")
     tabla = pd.DataFrame(
         [{"A (N-S)": x, "B (E-O)": y, "C (giro)": z, "¿Conflicto?": "SÍ" if k else "NO",
           "Causa": t} for x, y, z, k, t in boole.tabla_verdad()])

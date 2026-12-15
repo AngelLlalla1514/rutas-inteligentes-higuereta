@@ -1,6 +1,6 @@
 # Smart Routes: Urban Transport Optimization
 
-🇪🇸 [Leer en español](README.es.md) · 🇷🇺 [Краткое описание на русском](#краткое-описание-на-русском)
+🇪🇸 [Leer en español](README.es.md) · 🇷🇺 [Краткое описание на русском](#краткое-описание-на-русском) 🔗 **Live demo:** https://rutas-inteligentes-higuereta.streamlit.app/
 
 **Every morning, thousands of drivers lose time at the Óvalo Higuereta (Santiago de Surco, Lima),
 one of the city's busiest intersections.** This project builds a mathematical and computational
@@ -110,6 +110,8 @@ Released under the [MIT License](LICENSE).
 ---
 
 ## Краткое описание на русском
+
+🔗 **Демо онлайн:** https://rutas-inteligentes-higuereta.streamlit.app/
 
 **Умные маршруты: оптимизация городского транспорта.** Математическая и компьютерная модель
 для сокращения времени поездки на площади Овало Игерета (Лима, Перу). Используются алгоритм

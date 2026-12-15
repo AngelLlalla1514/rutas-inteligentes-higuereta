@@ -1,6 +1,6 @@
 # Rutas Inteligentes: optimización del transporte urbano
 
-🇬🇧 [Read in English](README.md)
+🇬🇧 [Read in English](README.md) 🔗 **Demo en vivo:** https://rutas-inteligentes-higuereta.streamlit.app/
 
 **Cada mañana, miles de conductores pierden tiempo en el Óvalo Higuereta (Santiago de Surco, Lima),
 una de las intersecciones más congestionadas de la ciudad.** Este proyecto construye un modelo
